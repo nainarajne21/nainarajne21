@@ -4,7 +4,7 @@
 💻 Passionate about Artificial Intelligence and Machine Learning  
 🚀 Currently building real-world AI projects  
 
----
+
 
 ## 🧠 Skills
 
@@ -14,21 +14,21 @@
 - Docker 🐳  
 - Git & GitHub  
 - Problem Solving  
+- Data Analytics and Science
 
----
 
 ## 🚀 Projects
 
 ### 🔹 AI Customer Support System  
 An AI-powered customer support assistant that handles user complaints like password resets, billing issues, and refunds.
 
-🌐 **Live Demo:**  
-https://huggingface.co/spaces/Naira21/customer-support  
+#Smart data analytic platform  
+  
 
 📂 **Project Repository:**  
 https://github.com/nainarajne21/ai-customer-support-system  
 
----
+
 
 ## 📚 Currently Learning
 
@@ -36,8 +36,8 @@ https://github.com/nainarajne21/ai-customer-support-system
 - Deep Learning  
 - AI System Design  
 - Python Advanced Concepts  
+- Data Analytics and Science
 
----
 
 ## 🎯 Goals
 
@@ -49,17 +49,3 @@ https://github.com/nainarajne21/ai-customer-support-system
 
 
 
-<!--
-**nainarajne21/nainarajne21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
